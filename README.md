@@ -9,7 +9,7 @@ selama jendela terbuka, dan LCD menampilkan angka PPM beserta status
 jendela (BUKA/TUTUP).
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/yE1z-eyBG8w
 
 ## Komponen
 
